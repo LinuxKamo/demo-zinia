@@ -8,7 +8,7 @@ function Navbar() {
           ZINIA<span className="text-blue-600">.</span>
         </h1>
 
-        <ul className="hidden md:flex gap-10 font-semibold text-slate-600">
+        <ul className="hidden md:flex gap-10 font-semibold text-slate-600 overflow-x-auto whitespace-nowrap scrollbar-hide">
           <li>
             <a href="#" className="cursor-pointer hover:text-blue-600 transition-colors">Home</a>
           </li>

@@ -7,19 +7,19 @@ function ServiceCard({
 }) {
   return (
     <div
-      className={`flex ${reverse ? "flex-row-reverse space-x-reverse" : "flex-row"} space-x-8 relative h-100 p-2`}
+      className={`flex flex-col ${reverse ? "md:flex-row-reverse md:space-x-reverse" : "md:flex-row"} md:space-x-8 relative bg-white md:bg-transparent rounded-2xl md:rounded-none overflow-hidden h-full p-2`}
     >
       <img
         src={image}
         alt={imageAlt}
-        className={`object-cover h-full w-1/2 ${reverse ? "rounded-l-lg" : "rounded-r-lg"}`}
+        className={`object-cover h-64 md:h-full w-full md:w-1/2 ${reverse ? "md:rounded-l-lg" : "md:rounded-r-lg"} rounded-t-2xl md:rounded-t-none`}
       />
-      <div className="flex flex-col space-y-5 items-start">
-        <h3 className="text-2xl font-bold">{title}</h3>
+      <div className="flex flex-col space-y-4 md:space-y-5 p-6 md:p-0 items-start">
+        <h3 className="text-xl md:text-2xl font-bold text-slate-900">{title}</h3>
         {description && (
-          <ul>
+          <ul className="space-y-2">
             {description.map((item, index) => (
-              <li className="list-disc ml-4" key={index}>
+              <li className="list-disc ml-5 text-slate-600 font-medium" key={index}>
                 {item}
               </li>
             ))}

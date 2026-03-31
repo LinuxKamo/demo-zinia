@@ -17,20 +17,20 @@ import Footer from "./componets/Footer";
 
 function App() {
   return (
-    <div className="space-y-10">
+    <div className="space-y-7">
       <Navbar />
       <Hero />
-      <div id="about" className="space-y-3 pt-24 scroll-mt-24">
-        <h1 className="text-center text-4xl font-bold">
+      <div id="about" className="space-y-3 pt-16 md:pt-24 scroll-mt-24">
+        <h1 className="text-center text-3xl md:text-4xl font-bold px-4">
           Peace of Mind in Four Simple Steps
         </h1>
-        <h4 className="text-center text-md font-medium text-neutral-600">
+        <h4 className="text-center text-sm md:text-md font-medium text-neutral-600 px-6">
           Our streamlined process ensures you get the insights you need quickly
           and efficiently.
         </h4>
       </div>
 
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-10 px-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10 px-6 md:px-10">
         <Step
           image={check}
           title="Request a Quote"
@@ -60,25 +60,29 @@ function App() {
           step="4"
         />
       </div>
-      <div id="services" className="space-y-3 pt-24 scroll-mt-24">
-        <h1 className="text-center text-4xl font-bold">Our Services</h1>
+      <div id="services" className="space-y-3 pt-16 md:pt-24 scroll-mt-24">
+        <h1 className="text-center text-3xl md:text-4xl font-bold">
+          Our Services
+        </h1>
 
-        <h4 className="text-center text-md font-medium text-neutral-600">
+        <h4 className="text-center text-sm md:text-md font-medium text-neutral-600 px-6">
           Comprehensive inspection services tailored to your needs.
         </h4>
       </div>
-      <ServiceCard
-        image={offplan}
-        title="Off-plan Snagging Inspection"
-        description={[
-          "A thorough examination of off-plan properties highlighting material defects",
-          " cosmetic imperfections",
-          "poor workmanship",
-          " faulty installations to be rectified by the develope",
-        ]}
-        imageAlt=""
-      />
-      <div className="grid grid-cols-2">
+      <div className="px-6 md:px-0">
+        <ServiceCard
+          image={offplan}
+          title="Off-plan Snagging Inspection"
+          description={[
+            "A thorough examination of off-plan properties highlighting material defects",
+            " cosmetic imperfections",
+            "poor workmanship",
+            " faulty installations to be rectified by the develope",
+          ]}
+          imageAlt=""
+        />
+      </div>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 px-6 md:px-0">
         <ServiceCard
           image={preinspection}
           title="Pre-listing Inspection"
@@ -99,7 +103,7 @@ function App() {
           reverse={true}
         />
       </div>
-      <div className="grid grid-cols-2">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 px-6 md:px-0">
         <ServiceCard
           image={commecial}
           title="Commercial Inspections"
