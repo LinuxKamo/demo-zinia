@@ -8,11 +8,11 @@ function Footer() {
           
           {/* Brand Info */}
           <div className="md:col-span-4">
-            <h2 className="text-2xl font-extrabold tracking-tight text-white mb-6">
-              ZINIA<span className="text-blue-500">.</span>
+            <h2 className="text-2xl font-extrabold tracking-tight text-white mb-6 uppercase">
+              RS<span className="text-blue-500"> PROPERTY.</span>
             </h2>
             <p className="text-slate-400 mb-8 leading-relaxed max-w-sm font-medium">
-              Professional home and commercial inspection services across Gauteng. 
+              Professional property inspection services across Gauteng. 
               Clarity and peace of mind for every property decision.
             </p>
             <div className="flex gap-4">
@@ -30,7 +30,7 @@ function Footer() {
           <div className="md:col-span-5">
             <h3 className="text-white font-bold mb-6 tracking-wide uppercase text-sm">Privacy Policy</h3>
             <p className="text-slate-400 text-sm leading-relaxed font-medium italic mb-4">
-              "Zinia Holdings is committed to protecting the privacy of our website users and do not use or disclose information about your individual visits to the site, or information that you may give the Zinia Home Inspectors, such as your name, address, email address. Third party cookies are however used to garner certain information pertaining to individuals in order to enhance our online customer experience"
+              "RS Property Inspection Services is committed to protecting the privacy of our website users and do not use or disclose information about your individual visits to the site, or information that you may give the RS Property Inspectors, such as your name, address, email address. Third party cookies are however used to garner certain information pertaining to individuals in order to enhance our online customer experience"
             </p>
           </div>
 
@@ -49,7 +49,7 @@ function Footer() {
         {/* Copyright */}
         <div className="pt-12 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-slate-500 text-xs font-bold tracking-widest uppercase">
-            © {new Date().getFullYear()} ZINIA HOLDINGS. ALL RIGHTS RESERVED.
+            © {new Date().getFullYear()} RS PROPERTY INSPECTION SERVICES. ALL RIGHTS RESERVED.
           </p>
           <div className="flex gap-8 text-xs font-bold tracking-widest uppercase text-slate-500">
             <a href="#" className="hover:text-white transition-colors">Terms of Use</a>

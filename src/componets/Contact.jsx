@@ -76,7 +76,7 @@ function Contact() {
                     <h3 className="font-bold text-slate-900 mb-1 tracking-wide uppercase text-[10px] md:text-xs">
                       E-mail Us
                     </h3>
-                    <p className="text-slate-600 font-medium text-sm md:text-base">hi@zinia.co.za</p>
+                    <p className="text-slate-600 font-medium text-sm md:text-base">hi@rspis.co.za</p>
                   </div>
                 </div>
               </div>

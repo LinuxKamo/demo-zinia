@@ -4,8 +4,8 @@ function Navbar() {
   return (
     <nav className="fixed top-0 left-0 w-full z-50 bg-white/70 backdrop-blur-xl border-b border-white/20">
       <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-5">
-        <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 cursor-pointer">
-          ZINIA<span className="text-blue-600">.</span>
+        <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 cursor-pointer uppercase">
+          RS<span className="text-blue-600"> PROPERTY.</span>
         </h1>
 
         <ul className="hidden md:flex gap-10 font-semibold text-slate-600 overflow-x-auto whitespace-nowrap scrollbar-hide">
